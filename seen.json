@@ -277,6 +277,12 @@
       "title": "Thông báo Tổ chức Thi cuối HK1 (đợt 2) - 2026-2027",
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-to-chuc-thi-cuoi-hk1-dot-2-2026-2027"
     },
+    "6fec73e95dbed531e4f61ad8efb41d49a695e10fdc2879a128f546472b6d9400": {
+      "date": "09/12/2026",
+      "first_seen_at": "2026-12-09T13:11:00.133013+00:00",
+      "title": "THÔNG BÁO Danh sách và lịch báo cáo Vòng loại Cuộc thi HUIT Data Science Challenge 2026",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-danh-sach-va-lich-bao-cao-vong-loai-cuoc-thi-huit-data-science-challenge-2026"
+    },
     "705ab40eca168cc6ca43de7b635d68569e5bcb46df07c3c301511a298fb25548": {
       "date": "22/10/2026",
       "first_seen_at": "2026-10-22T10:24:12.068756+00:00",
@@ -698,5 +704,5 @@
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-cac-dot-khao-sat-trong-hoc-ky-ii-nam-hoc-2025-2026"
     }
   },
-  "updated_at": "2026-12-09T01:22:10.384521+00:00"
+  "updated_at": "2026-12-09T13:11:00.133065+00:00"
 }
