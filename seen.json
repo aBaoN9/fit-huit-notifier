@@ -97,6 +97,12 @@
       "title": "THÔNG BÁO: PHÂN CÔNG GIẢNG VIÊN HƯỚNG DẪN CÁC HỌC PHẦN THỰC TẬP ĐỢT 1 NĂM HỌC 2026-2027",
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-phan-cong-giang-vien-huong-dan-cac-hoc-phan-thuc-tap-dot-1-nam-hoc-2026-2027"
     },
+    "200e76dbe9579cd8496c6746d016af8a8892b3788162be9109694723be917622": {
+      "date": "09/12/2026",
+      "first_seen_at": "2026-12-10T04:22:39.505568+00:00",
+      "title": "Thông báo thay đổi Địa điểm Hội đồng khóa luận tốt nghiệp (HĐ 52)",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-thay-doi-dia-diem-hoi-dong-khoa-luan-tot-nghiep-hd-52"
+    },
     "2145de64ab20379faf17eb95533a4f88f1b454c739db51bdfc54a5239b8eab51": {
       "date": "19/10/2026",
       "first_seen_at": "2026-10-19T18:23:10.078364+00:00",
@@ -150,6 +156,12 @@
       "first_seen_at": "2026-06-03T15:59:21.126668+00:00",
       "title": "Văn bản quy định",
       "url": "https://fit.huit.edu.vn/van-ban-quy-dinh"
+    },
+    "45bd97d4dade2d16930cc383c152a204686ae6eaecc8f669f4ddd86538ad026c": {
+      "date": "08/12/2026",
+      "first_seen_at": "2026-12-10T04:22:38.349527+00:00",
+      "title": "Thông báo về việc nghỉ tết Dương lịch và tết Nguyên đán Đinh Mùi năm 2027",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-viec-nghi-tet-duong-lich-va-tet-nguyen-dan-dinh-mui-nam-2027"
     },
     "482b6d14b0631f91590c1966080fba319f76dd77358a4471eac965888d410bcc": {
       "date": "15/08/2026",
@@ -559,6 +571,12 @@
       "title": "Quyết định ban hành Quy định về việc đánh giá rèn luyện của sinh viên Trường Đại học Công Thương Thành phố Hồ Chí Minh",
       "url": "https://fit.huit.edu.vn/thong-bao/quyet-dinh-ban-hanh-quy-dinh-ve-viec-danh-gia-ren-luyen-cua-sinh-vien-truong-dai-hoc-cong-thuong-thanh-pho-ho-chi-minh"
     },
+    "d446d94b3ad29ab9a69328d1d4f5de4627a6dffda37aca0aded121f73f5c74f5": {
+      "date": "10/12/2026",
+      "first_seen_at": "2026-12-10T04:22:40.611243+00:00",
+      "title": "Thông báo về việc đăng ký học trước một số học phần của chương trình đào tạo trình độ Thạc sĩ học kỳ 2 năm học 2026-2027 dành cho sinh viên hệ đại học",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-viec-dang-ky-hoc-truoc-mot-so-hoc-phan-cua-chuong-trinh-dao-tao-trinh-do-thac-si-hoc-ky-2-nam-hoc-2026-2027-danh-cho-sinh-vien-he-dai-hoc"
+    },
     "d5b28791e23566747255bd82c401223616aca661916e392b3fcfa118a91c5446": {
       "date": "",
       "first_seen_at": "2026-06-03T15:59:21.126668+00:00",
@@ -570,6 +588,18 @@
       "first_seen_at": "2026-06-03T15:59:21.126668+00:00",
       "title": "Chương trình đào tạo các lớp",
       "url": "https://fit.huit.edu.vn/nganhan/chuong-trinh-dao-tao-cac-lop-ngan-han-2025-2026"
+    },
+    "d6a35a4457efd4844c062779619b114a9ccf35fe9d5d8a35b2b67d79b36b8bee": {
+      "date": "09/12/2026",
+      "first_seen_at": "2026-12-10T04:22:40.039239+00:00",
+      "title": "Thông báo mở các lớp học phần bổ sung HK2 2026-2027",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-mo-cac-lop-hoc-phan-bo-sung-hk2-2026-2027"
+    },
+    "d82f0cb6d300378648ca0e76ddd7edb5011778feaccae5acb13c1c6b50e232f7": {
+      "date": "09/12/2026",
+      "first_seen_at": "2026-12-10T04:22:38.934998+00:00",
+      "title": "Thông báo về việc điều chỉnh lịch khám sức khỏe năm 2026 của sinh viên",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-viec-dieu-chinh-lich-kham-suc-khoe-nam-2026-cua-sinh-vien"
     },
     "d8801d0a5f9a422f05b71aeb93c2c52947ae61fb18ea4090c6af3cdb2bf8ddad": {
       "date": "09/09/2026",
@@ -704,5 +734,5 @@
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-cac-dot-khao-sat-trong-hoc-ky-ii-nam-hoc-2025-2026"
     }
   },
-  "updated_at": "2026-12-09T13:11:00.133065+00:00"
+  "updated_at": "2026-12-10T04:22:40.611285+00:00"
 }
