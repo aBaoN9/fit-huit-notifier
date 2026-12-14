@@ -103,6 +103,12 @@
       "title": "Thông báo thay đổi Địa điểm Hội đồng khóa luận tốt nghiệp (HĐ 52)",
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-thay-doi-dia-diem-hoi-dong-khoa-luan-tot-nghiep-hd-52"
     },
+    "20ef9bc0282f8e66eae2c32198f33ffa4d9e19d512b0fdbb0a248c559a76b5c3": {
+      "date": "14/12/2026",
+      "first_seen_at": "2026-12-14T13:15:58.521344+00:00",
+      "title": "THÔNG BÁO Danh sách các đội thi Vòng chung kết Cuộc thi HUIT Data Science Challenge 2026",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-danh-sach-cac-doi-thi-vong-chung-ket-cuoc-thi-huit-data-science-challenge-2026"
+    },
     "2145de64ab20379faf17eb95533a4f88f1b454c739db51bdfc54a5239b8eab51": {
       "date": "19/10/2026",
       "first_seen_at": "2026-10-19T18:23:10.078364+00:00",
@@ -162,6 +168,12 @@
       "first_seen_at": "2026-12-10T04:22:38.349527+00:00",
       "title": "Thông báo về việc nghỉ tết Dương lịch và tết Nguyên đán Đinh Mùi năm 2027",
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-viec-nghi-tet-duong-lich-va-tet-nguyen-dan-dinh-mui-nam-2027"
+    },
+    "47ae20c4d51caaf8371fd50968595278b30d60b28816aae9e849b0f1b2606d29": {
+      "date": "14/12/2026",
+      "first_seen_at": "2026-12-14T13:15:57.388482+00:00",
+      "title": "Thông báo số 3 - Danh sách các đội vào chung kết HUTI SSIIC 2026",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-so-3-danh-sach-cac-doi-vao-chung-ket-huti-ssiic-2026"
     },
     "482b6d14b0631f91590c1966080fba319f76dd77358a4471eac965888d410bcc": {
       "date": "15/08/2026",
@@ -457,6 +469,12 @@
       "title": "Thông báo Triển khai đợt Thực tập đợt 3 HK2 2026-2027",
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-trien-khai-dot-thuc-tap-dot-3-hk2-2026-2027"
     },
+    "ad7ee628485302d86925c74ec9c84db8467b8c868d3c3cfe040bd45baafe286e": {
+      "date": "14/12/2026",
+      "first_seen_at": "2026-12-14T13:15:57.960970+00:00",
+      "title": "Thông báo về việc tham gia BHYT năm 2027 (Đợt 2)",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-viec-tham-gia-bhyt-nam-2027-dot-2"
+    },
     "b390262910d75a8a66ef27947ade3108c1aa38745f83ca0c2cf64b1701726b4c": {
       "date": "21/11/2026",
       "first_seen_at": "2026-11-23T10:12:00.849862+00:00",
@@ -740,5 +758,5 @@
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-cac-dot-khao-sat-trong-hoc-ky-ii-nam-hoc-2025-2026"
     }
   },
-  "updated_at": "2026-12-13T23:58:20.983027+00:00"
+  "updated_at": "2026-12-14T13:15:58.521379+00:00"
 }
