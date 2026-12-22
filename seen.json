@@ -115,11 +115,23 @@
       "title": "THÔNG BÁO DANH SÁCH SINH VIÊN ĐƯỢC CẤP HỌC BỔNG KHUYẾN KHÍCH HỌC TẬP HỌC KỲ II NĂM HỌC 2025 - 2026",
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-danh-sach-sinh-vien-duoc-cap-hoc-bong-khuyen-khich-hoc-tap-hoc-ky-ii-nam-hoc-2025-2026"
     },
+    "25856ba11b2877485c907133be314bec2a05a4311252f8b1a189c7b8e5d6ffe4": {
+      "date": "22/12/2026",
+      "first_seen_at": "2026-12-22T12:53:19.392744+00:00",
+      "title": "THÔNG BÁO: VỀ VIỆC KIỂM TRA, ĐỐI CHIẾU BẰNG TỐT NGHIỆP THPT ĐỂ HOÀN THÀNH HỒ SƠ XÉT TỐT NGHIỆP",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-viec-kiem-tra-doi-chieu-bang-tot-nghiep-thpt-de-hoan-thanh-ho-so-xet-tot-nghiep"
+    },
     "290b02526eca438cd2d3141594a083f4f92e85069f0a0532f192e7474893d7fd": {
       "date": "",
       "first_seen_at": "2026-06-03T15:59:21.126668+00:00",
       "title": "Các hướng nghiên cứu",
       "url": "https://fit.huit.edu.vn/nghien-cuu/cac-huong-nghien-cuu-chinh"
+    },
+    "29207ad87b4f8a8281e0ea37c1839f6d282e1d0e9840625922fcd2d0c4d4ef49": {
+      "date": "22/12/2026",
+      "first_seen_at": "2026-12-22T12:53:18.693481+00:00",
+      "title": "THÔNG BÁO Về kế hoạch xét tốt nghiệp cho sinh viên trình độ Đại học đợt Tháng 01 năm 2027",
+      "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-ke-hoach-xet-tot-nghiep-cho-sinh-vien-trinh-do-dai-hoc-dot-thang-01-nam-2027"
     },
     "2a5a91b4d605471b7e0428f1f58a9a0e53fb3a97564f028c74c18a25d344a3b8": {
       "date": "",
@@ -384,6 +396,12 @@
       "first_seen_at": "2026-06-16T19:55:00.775943+00:00",
       "title": "Thông báo V/v thực hiện khảo sát ý kiến người học về mức độ đạt chuẩn đầu ra học phần dành cho sinh viên khóa 15ĐH và 16ĐH trong học kỳ II năm học 2025-2026",
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-vv-thuc-hien-khao-sat-y-kien-nguoi-hoc-ve-muc-do-dat-chuan-dau-ra-hoc-phan-danh-cho-sinh-vien-khoa-15dh-va-16dh-trong-hoc-ky-ii-nam-hoc-2025-2026"
+    },
+    "82c8b8bedc48e6b6db77e722cb8de51598680f9f3c33042a71567c6cf9e79449": {
+      "date": "",
+      "first_seen_at": "2026-12-22T12:53:18.019897+00:00",
+      "title": "26 Tháng 12 Tổ chức Hội nghị tổng kết hoạt động khoa học công nghệ năm học 2025 - 2026",
+      "url": "https://fit.huit.edu.vn/su-kien/to-chuc-hoi-nghi-tong-ket-hoat-dong-khoa-hoc-cong-nghe-nam-hoc-2025-2026"
     },
     "8678b7948a3f479b5b68c06be4297b357380bfd8596ba7cf9eb65e1d0fc38ced": {
       "date": "",
@@ -776,5 +794,5 @@
       "url": "https://fit.huit.edu.vn/thong-bao/thong-bao-ve-cac-dot-khao-sat-trong-hoc-ky-ii-nam-hoc-2025-2026"
     }
   },
-  "updated_at": "2026-12-22T05:19:12.947229+00:00"
+  "updated_at": "2026-12-22T12:53:19.392776+00:00"
 }
